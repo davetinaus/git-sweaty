@@ -1214,6 +1214,33 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25430280735",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "name": "Centennial Park",
+      "subtype": "cycling",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25440937088",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 7,
+      "name": "Westmead - M7 - Bankstown",
+      "subtype": "cycling",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25440938787",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 6,
+      "name": "Camperdown - Redfern",
+      "subtype": "cycling",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25440939425",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -1909,6 +1936,17 @@
           "distance": 8190.900000000001,
           "elevation_gain": 204.20194029808044,
           "moving_time": 1761.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25440937088",
+            "25440938787",
+            "25440939425"
+          ],
+          "count": 3,
+          "distance": 103945.9,
+          "elevation_gain": 1245.4558290904388,
+          "moving_time": 18853.0
         }
       },
       "Run": {
@@ -2400,7 +2438,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/554abf26-909b-4f91-83b3-077c2d9e7756",
-  "generated_at": "2026-12-18T19:32:57.491371+00:00",
+  "generated_at": "2026-12-19T19:00:28.228172+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/554abf26-909b-4f91-83b3-077c2d9e7756",
   "repo": "davetinaus/git-sweaty",

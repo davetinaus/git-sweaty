@@ -1753,5 +1753,44 @@
     "start_date_local": "2026-12-17T18:10:51",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 21092.1,
+    "elevation_gain": 226.61478805541992,
+    "id": "25440937088",
+    "moving_time": 3915.0,
+    "name": "Centennial Park",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-19T14:12:55",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 80356.3,
+    "elevation_gain": 993.9876398509368,
+    "id": "25440938787",
+    "moving_time": 14453.0,
+    "name": "Westmead - M7 - Bankstown",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-19T07:58:17",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 2497.5,
+    "elevation_gain": 24.85340118408203,
+    "id": "25440939425",
+    "moving_time": 485.0,
+    "name": "Camperdown - Redfern",
+    "raw_activity_type": "cycling",
+    "raw_type": "cycling",
+    "start_date_local": "2026-12-19T06:48:17",
+    "type": "Ride",
+    "year": 2026
   }
 ]
