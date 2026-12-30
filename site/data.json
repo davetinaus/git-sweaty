@@ -1241,6 +1241,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25440939425",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 22,
+      "name": "Night Ride",
+      "subtype": "cycling",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25553380695",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -1947,6 +1956,15 @@
           "distance": 103945.9,
           "elevation_gain": 1245.4558290904388,
           "moving_time": 18853.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "25553380695"
+          ],
+          "count": 1,
+          "distance": 15667.2,
+          "elevation_gain": 478.38460540771484,
+          "moving_time": 3227.0
         }
       },
       "Run": {
@@ -2438,7 +2456,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/554abf26-909b-4f91-83b3-077c2d9e7756",
-  "generated_at": "2026-12-29T21:45:06.228891+00:00",
+  "generated_at": "2026-12-30T23:54:27.562322+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/554abf26-909b-4f91-83b3-077c2d9e7756",
   "repo": "davetinaus/git-sweaty",
