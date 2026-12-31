@@ -1250,6 +1250,24 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25553380695",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 15,
+      "name": "Afternoon Ride",
+      "subtype": "cycling",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25564591582",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 13,
+      "name": "Afternoon Ride",
+      "subtype": "cycling",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25564593802",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -1965,6 +1983,16 @@
           "distance": 15667.2,
           "elevation_gain": 478.38460540771484,
           "moving_time": 3227.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "25564591582",
+            "25564593802"
+          ],
+          "count": 2,
+          "distance": 23280.2,
+          "elevation_gain": 304.2064680457115,
+          "moving_time": 4761.0
         }
       },
       "Run": {
@@ -2456,7 +2484,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/554abf26-909b-4f91-83b3-077c2d9e7756",
-  "generated_at": "2026-12-30T23:54:27.562322+00:00",
+  "generated_at": "2026-12-31T21:13:35.988884+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/554abf26-909b-4f91-83b3-077c2d9e7756",
   "repo": "davetinaus/git-sweaty",
